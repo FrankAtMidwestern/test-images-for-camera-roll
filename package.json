@@ -1,0 +1,32 @@
+{
+  "name": "test-images-for-camera-roll",
+  "version": "1.0.0",
+  "description": "This repository contains utilities to generate datasets of images for testing camera roll, gallery, or media picker features in mobile applications.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "help": "node index.js help",
+    "fetch": "node scripts/fetch-commons-cc0.mjs",
+    "convert": "node scripts/convert-jpeg-to-heic.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrankAtMidwestern/test-images-for-camera-roll.git"
+  },
+  "keywords": [
+    "images",
+    "jpgs",
+    "pngs",
+    "heic",
+    "test"
+  ],
+  "author": "FrankAtMidwestern",
+  "license": "CC0-1.0",
+  "bugs": {
+    "url": "https://github.com/FrankAtMidwestern/test-images-for-camera-roll/issues"
+  },
+  "homepage": "https://github.com/FrankAtMidwestern/test-images-for-camera-roll#readme",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Dataset outputs (generated)
+
+manifest.json.bak*
+manifest.json.tmp-*
+
+# Bench / temp outputs (generated)
+tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
